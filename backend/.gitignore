@@ -1,0 +1,14 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Build & Logs
+*.exe
+*.log
+bin/
+dist/
+tmp/
